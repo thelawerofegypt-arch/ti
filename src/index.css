@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans Arabic", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    direction: rtl;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
+
+.searchable-select-content {
+  @apply absolute z-50 w-full mt-1 bg-white border border-slate-200 rounded-lg shadow-lg max-h-60 overflow-auto;
+}
+
+.timeline-item::before {
+  content: '';
+  @apply absolute left-[-1.5px] top-0 bottom-0 w-[3px] bg-slate-200;
+}
+
+.timeline-item:last-child::before {
+  @apply h-4;
+}
